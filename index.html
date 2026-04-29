@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Inventory Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Inventory Dashboard</h1>
+
+    <!-- Dashboard Summary -->
+    <div class="dashboard">
+        <div>Total Products: <span id="totalProducts">0</span></div>
+        <div>Total Quantity: <span id="totalQuantity">0</span></div>
+        <div>Low Stock Items: <span id="lowStock">0</span></div>
+    </div>
+
+    <!-- Add Product -->
+    <h2>Add Product</h2>
+    <input type="text" id="name" placeholder="Product Name">
+    <input type="number" id="quantity" placeholder="Quantity">
+    <button onclick="addProduct()">Add</button>
+
+    <!-- Inventory Table -->
+    <h2>Inventory</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Quantity</th>
+                <th>Update</th>
+            </tr>
+        </thead>
+        <tbody id="inventoryTable"></tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>
